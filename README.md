@@ -1,10 +1,7 @@
 一、開發初衷
 平常在玩火毒練功時，經常需要在不同位置施放致命毒霧。
-
 尤其是在大型地圖來回跑動時，很容易忘記哪一團毒霧快要消失、哪個位置需要補放技能，影響整體練功節奏。
-
-後來就自己開發了一款「Artale 偵煙機」，透過獨立的懸浮視窗，協助管理多次施放技能的剩餘時間。
-
+後來就找AI做了一款「Artale 偵煙機」，透過獨立的懸浮視窗，協助管理多次施放技能的剩餘時間。
 目前也支援烈焰巫師的火牢術屏障，希望分享給有相同需求的玩家使用。
 
 －－－－－－－－－－－－－－－－－－－－
@@ -30,7 +27,13 @@
 - 懸浮視窗不透明度
 - 背景顏色及不透明度
 - 懸浮視窗位置
-（此處放置三種顯示模式的比較截圖）
+<img width="300" height="47" alt="image" src="https://github.com/user-attachments/assets/92f6b988-0baa-4d57-9c05-3fd8585e88d7" />
+
+<img width="311" height="68" alt="image" src="https://github.com/user-attachments/assets/b2030ef1-76d2-456c-9aa4-056ac301751e" />
+
+<img width="271" height="98" alt="image" src="https://github.com/user-attachments/assets/10ddad91-8e52-4712-![Uploading image.png…]()
+9696-b805541bc02a" />
+
 ◆ 快捷鍵功能
 - 技能施放計時
 - 撤銷上一次計時
