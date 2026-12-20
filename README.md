@@ -31,8 +31,7 @@
 
 <img width="311" height="68" alt="image" src="https://github.com/user-attachments/assets/b2030ef1-76d2-456c-9aa4-056ac301751e" />
 
-<img width="271" height="98" alt="image" src="https://github.com/user-attachments/assets/10ddad91-8e52-4712-![Uploading image.png…]()
-9696-b805541bc02a" />
+<img width="276" height="96" alt="image" src="https://github.com/user-attachments/assets/612fbeea-9feb-40fc-95aa-747b2dd5b850" />
 
 ◆ 快捷鍵功能
 - 技能施放計時
