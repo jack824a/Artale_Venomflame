@@ -74,11 +74,13 @@
 這款工具最初是為了改善自己的練功體驗而製作，經過多次實際使用及調整，才慢慢發展成目前的版本。
 
 如果有其他功能建議，或在使用過程中遇到任何問題，歡迎在下方留言交流，有時間會持續更新及改善。
-<img width="557" height="334" alt="image" src="https://github.com/user-attachments/assets/528b8a29-9e42-4d7b-88a6-7fad82d063e9" />
-<img width="271" height="98" alt="image" src="https://github.com/user-attachments/assets/10ddad91-8e52-4712-9696-b805541bc02a" />
-
-
 希望能讓各位火毒及烈焰巫師玩家練功時更加輕鬆，也少一點忘記補煙的困擾。
 
 作者：小無
 Discord：xiaowu27
+
+－－－截圖－－－－－－－－－－－－－－－
+<img width="557" height="334" alt="image" src="https://github.com/user-attachments/assets/528b8a29-9e42-4d7b-88a6-7fad82d063e9" />
+<img width="271" height="98" alt="image" src="https://github.com/user-attachments/assets/10ddad91-8e52-4712-9696-b805541bc02a" />
+
+
