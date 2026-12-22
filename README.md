@@ -77,11 +77,22 @@
 如果有其他功能建議，或在使用過程中遇到任何問題，歡迎在下方留言交流，有時間會持續更新及改善。
 希望能讓各位火毒及烈焰巫師玩家練功時更加輕鬆，也少一點忘記補煙的困擾。
 
+－－－版本更新－－－－－－－－－－－－－－－－－
+v0.9.0 
+- 新增計時數量設定，可自由選擇 1～6 格。
+- 火毒與烈焰巫師可分別儲存計時數量。
+- 火牢術屏障統一採用與致命毒霧相同的計時邏輯。
+- 計時滿額後，移除最短倒數，其餘向前補位。
+
 作者：小無
 Discord：xiaowu27
 
 －－－截圖－－－－－－－－－－－－－－－
 <img width="557" height="334" alt="image" src="https://github.com/user-attachments/assets/528b8a29-9e42-4d7b-88a6-7fad82d063e9" />
+<img width="564" height="340" alt="image" src="https://github.com/user-attachments/assets/58df9afb-180e-493e-8908-8bbaf8eb31a8" />
+
 <img width="271" height="98" alt="image" src="https://github.com/user-attachments/assets/10ddad91-8e52-4712-9696-b805541bc02a" />
+<img width="259" height="93" alt="image" src="https://github.com/user-attachments/assets/baaf6617-7e16-4717-9dbc-9ce090cd8c9b" />
+
 
 
